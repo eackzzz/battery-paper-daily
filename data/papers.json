@@ -694,6 +694,24 @@
    "query": "sodium-rich layered cathode",
    "route": "聚阴离子",
    "first_seen": "2026-11-28"
+  },
+  "doi:10.1021/jacs.6c16261": {
+   "key": "doi:10.1021/jacs.6c16261",
+   "source": "Crossref",
+   "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+   "abstract": "Prussian blue analogues (PBAs) are attractive cathodes for aqueous potassium-ion batteries (AKIBs), but simultaneously optimizing capacity, rate capability, and cycling stability requires coordinated control of composition, ion transport, and electrochemical activation. High-entropy tailoring can mitigate these trade-offs, yet its configurational complexity creates a vast design space that is inefficient to explore by conventional trial-and-error. Here, we combine AI-Chemist robotic experimentation, machine-learning-guided closed-loop optimization, and data- and knowledge-driven analysis to identify HE-PBA-Dmax as the lead composition and establish a high-voltage activation pathway. High-voltage activation reconstructs the selected precursor into an M–O(H)/PBA composite electrode while retaining a PBA-rich interior. The reconstructed M–O(H)/PBA composite electrode delivers discharge capacities of 340 mAh g–1 at 1.5 A g–1 and 141 mAh g–1 at 30 A g–1, and retains 101 mAh g–1 after 22,000 cycles (three-electrode configuration). Spectroscopic, microscopic, and kinetic analyses link this response to coupled framework redox and fast near-surface redox/pseudocapacitive storage. This work establishes a composition–kinetics relationship for HE-PBA precursors and demonstrates how subsequent electrochemical near-surface reconstruction can produce high-capacity, high-rate composite electrodes. More broadly, the workflow provides an explainable strategy for navigating high-dimensional composition spaces and coupling data-selected precursors with electrochemical activation.",
+   "date": "2026-11-28",
+   "issue_date": "2026-11-28",
+   "url": "https://doi.org/10.1021/jacs.6c16261",
+   "venue": "Journal of the American Chemical Society",
+   "authors": [
+    "Lulu Guo",
+    "Yang Wang",
+    "Zikai Xie"
+   ],
+   "query": "Prussian blue analogue sodium cathode",
+   "route": "普鲁士蓝",
+   "first_seen": "2026-11-29"
   }
  }
 }
