@@ -6,15 +6,13 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-11-29 03:37 UTC　·　**今日新增**：1 篇　·　**累计收录**：41 篇
+**最近更新**：2026-11-30 04:04 UTC　·　**今日新增**：0 篇　·　**累计收录**：41 篇
 
 ---
 
 ## 今日新增
 
-- **[AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes](https://doi.org/10.1021/jacs.6c16261)**  
-  <sub>2026-11-28 · Journal of the American Chemical Society · Lulu Guo、Yang Wang、Zikai Xie 等（期刊期次 2026-11-28）</sub>  
-  > Prussian blue analogues (PBAs) are attractive cathodes for aqueous potassium-ion batteries (AKIBs), but simultaneously optimizing capacity, rate capability, and cycling stability requires coordinated control of composition, ion transport, a…
+今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
 
 ---
 
