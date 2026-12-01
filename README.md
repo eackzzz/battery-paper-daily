@@ -6,13 +6,18 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-11-30 04:04 UTC　·　**今日新增**：0 篇　·　**累计收录**：41 篇
+**最近更新**：2026-12-01 11:39 UTC　·　**今日新增**：2 篇　·　**累计收录**：43 篇
 
 ---
 
 ## 今日新增
 
-今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
+- **[Local Coordination Modulation Enables Reversible High-Voltage V4+/V5+ Redox in Mn-Containing NASICON Cathodes](https://doi.org/10.1016/j.ensm.2026.105699)**  
+  <sub>2026-12-01 · Energy Storage Materials · Junwei Sun、Xiaoyu Shi、Xiaofeng Li 等</sub>  
+
+- **[Suppressing Maricite-Type NaFePO4 Impurities in Na4Fe3(PO4)2(P2O7) Through Cationic-Mediated Competitive Reaction for Sodium-Ion Batteries](https://doi.org/10.1021/acsenergylett.6c02781)**  
+  <sub>2026-11-30 · ACS Energy Letters · Fumin Li、Changyu Liu、Kean Chen 等（期刊期次 2026-11-30）</sub>  
+  > Na4Fe3(PO4)2P2O7 (NFPP) is a cathode candidate for sodium-ion batteries (SIBs). However, the inevitable formation of electrochemically inactive maricite-type NaFePO4 (NFP) impurity at relatively low temperatures (∼350–400 °C) during synthes…
 
 ---
 

@@ -712,6 +712,42 @@
    "query": "Prussian blue analogue sodium cathode",
    "route": "普鲁士蓝",
    "first_seen": "2026-11-29"
+  },
+  "doi:10.1021/acsenergylett.6c02781": {
+   "key": "doi:10.1021/acsenergylett.6c02781",
+   "source": "Crossref",
+   "title": "Suppressing Maricite-Type NaFePO4 Impurities in Na4Fe3(PO4)2(P2O7) Through Cationic-Mediated Competitive Reaction for Sodium-Ion Batteries",
+   "abstract": "Na4Fe3(PO4)2P2O7 (NFPP) is a cathode candidate for sodium-ion batteries (SIBs). However, the inevitable formation of electrochemically inactive maricite-type NaFePO4 (NFP) impurity at relatively low temperatures (∼350–400 °C) during synthesis remains a lingering challenge. Herein, we propose a deliberate cationic-mediated competitive coordination (CCC) strategy by introducing a trace amount of Cu2+ precursor. The preferentially formed Na2CuP2O7 intermediate suppresses the NFP generation, while its subsequent decomposition yields conductive Cu0 metal and partial Cu2+ substitution at Fe2+ sites, thereby enhancing both electronic conductivity and structural stability. As a result, the optimized NFPP-0.12Cu delivers a reversible capacity of 112.3 mAh g–1 at 0.2 C, a rate capability of 91.4 mAh g–1 at 50 C, and a capacity retention of 90.2% after 8000 cycles at 10 C. This work establishes a paradigm that provides an effective strategy for regulating phase competition in polyanionic cathodes.",
+   "date": "2026-11-30",
+   "issue_date": "2026-11-30",
+   "url": "https://doi.org/10.1021/acsenergylett.6c02781",
+   "venue": "ACS Energy Letters",
+   "authors": [
+    "Fumin Li",
+    "Changyu Liu",
+    "Kean Chen"
+   ],
+   "query": "NaFePO4 cathode sodium",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-01"
+  },
+  "doi:10.1016/j.ensm.2026.105699": {
+   "key": "doi:10.1016/j.ensm.2026.105699",
+   "source": "Crossref",
+   "title": "Local Coordination Modulation Enables Reversible High-Voltage V4+/V5+ Redox in Mn-Containing NASICON Cathodes",
+   "abstract": "",
+   "date": "2026-12-01",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.ensm.2026.105699",
+   "venue": "Energy Storage Materials",
+   "authors": [
+    "Junwei Sun",
+    "Xiaoyu Shi",
+    "Xiaofeng Li"
+   ],
+   "query": "NASICON cathode sodium",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-01"
   }
  }
 }
