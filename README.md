@@ -6,18 +6,22 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-01 11:39 UTC　·　**今日新增**：2 篇　·　**累计收录**：43 篇
+**最近更新**：2026-12-02 18:05 UTC　·　**今日新增**：3 篇　·　**累计收录**：46 篇
 
 ---
 
 ## 今日新增
 
-- **[Local Coordination Modulation Enables Reversible High-Voltage V4+/V5+ Redox in Mn-Containing NASICON Cathodes](https://doi.org/10.1016/j.ensm.2026.105699)**  
-  <sub>2026-12-01 · Energy Storage Materials · Junwei Sun、Xiaoyu Shi、Xiaofeng Li 等</sub>  
+- **[Unlocking Bond‐Order Stabilization for High‐Performance Wide‐Voltage NASICON Cathodes](https://doi.org/10.1002/aenm.71904)**  
+  <sub>2026-12-02 · Advanced Energy Materials · Wei‐Jun Jiang、Zi‐Mei Long、Chen Dai 等（期刊期次 2026-12-01）</sub>  
+  > Wide‐voltage operation of NASICON‐type Na 3 V 2 (PO 4 ) 3 cathodes is challenged by multielectron‐redox‐induced [VO 6 ] octahedral distortion, triggering abrupt phase transitions and severe mechanical degradation. Herein, we propose a bond‐…
 
-- **[Suppressing Maricite-Type NaFePO4 Impurities in Na4Fe3(PO4)2(P2O7) Through Cationic-Mediated Competitive Reaction for Sodium-Ion Batteries](https://doi.org/10.1021/acsenergylett.6c02781)**  
-  <sub>2026-11-30 · ACS Energy Letters · Fumin Li、Changyu Liu、Kean Chen 等（期刊期次 2026-11-30）</sub>  
-  > Na4Fe3(PO4)2P2O7 (NFPP) is a cathode candidate for sodium-ion batteries (SIBs). However, the inevitable formation of electrochemically inactive maricite-type NaFePO4 (NFP) impurity at relatively low temperatures (∼350–400 °C) during synthes…
+- **[Application-oriented sodium-ion battery cathodes: performance boundaries and prospects for multi-cathode synergy](https://doi.org/10.1016/j.jechem.2026.09.090)**  
+  <sub>2026-12-02 · Journal of Energy Chemistry · Qingfeng Liu、Qiugu He、Zitong Fei 等</sub>  
+
+- **[Advancing Anode‐Free Lithium and Sodium Metal Batteries Through Inventory Management and Cathode Chemistry Innovation](https://doi.org/10.1002/adma.75853)**  
+  <sub>2026-12-01 · Advanced Materials · Siyuan Li、Weihua Jin、Shanshan Tang 等（期刊期次 2026-12-01）</sub>  
+  > Anode‐free lithium (Li) and sodium (Na) metal batteries offer a promising route to high‐energy‐density energy storage by eliminating excess metal or other active materials from the anode. Their practical deployment, however, is constrained…
 
 ---
 

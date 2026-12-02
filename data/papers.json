@@ -748,6 +748,60 @@
    "query": "NASICON cathode sodium",
    "route": "聚阴离子",
    "first_seen": "2026-12-01"
+  },
+  "doi:10.1016/j.jechem.2026.09.090": {
+   "key": "doi:10.1016/j.jechem.2026.09.090",
+   "source": "Crossref",
+   "title": "Application-oriented sodium-ion battery cathodes: performance boundaries and prospects for multi-cathode synergy",
+   "abstract": "",
+   "date": "2026-12-02",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.jechem.2026.09.090",
+   "venue": "Journal of Energy Chemistry",
+   "authors": [
+    "Qingfeng Liu",
+    "Qiugu He",
+    "Zitong Fei"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "其他",
+   "first_seen": "2026-12-02"
+  },
+  "doi:10.1002/adma.75853": {
+   "key": "doi:10.1002/adma.75853",
+   "source": "Crossref",
+   "title": "Advancing Anode‐Free Lithium and Sodium Metal Batteries Through Inventory Management and Cathode Chemistry Innovation",
+   "abstract": "Anode‐free lithium (Li) and sodium (Na) metal batteries offer a promising route to high‐energy‐density energy storage by eliminating excess metal or other active materials from the anode. Their practical deployment, however, is constrained by the finite Li or Na inventory, which is continuously depleted through irreversible reactions during repeated metal plating and stripping. This review summarizes the development of anode‐free Li and Na metal batteries, with a focus on the fundamental origins of the Li/Na inventory loss and the resulting capacity decay. Representative strategies for improving the reversibility of Li/Na plating and stripping are discussed. An emphasis is placed on anode‐free Na metal batteries, whose distinct deposition behavior, interfacial chemistry, and electrochemical characteristics present both unique challenges and opportunities for low‐cost, sustainable energy storage. Emerging anode‐free battery systems based on conversion‐type cathodes are further introduced as a viable route to improved energy density and resource sustainability. Finally, we outline the general design principles and future directions in materials chemistry, advanced characterizations and scalable manufacturing, providing important insights for advancing anode‐free Li and Na metal batteries from laboratory concepts to practical energy storage technologies.",
+   "date": "2026-12-01",
+   "issue_date": "2026-12-01",
+   "url": "https://doi.org/10.1002/adma.75853",
+   "venue": "Advanced Materials",
+   "authors": [
+    "Siyuan Li",
+    "Weihua Jin",
+    "Shanshan Tang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "其他",
+   "first_seen": "2026-12-02"
+  },
+  "doi:10.1002/aenm.71904": {
+   "key": "doi:10.1002/aenm.71904",
+   "source": "Crossref",
+   "title": "Unlocking Bond‐Order Stabilization for High‐Performance Wide‐Voltage NASICON Cathodes",
+   "abstract": "Wide‐voltage operation of NASICON‐type Na 3 V 2 (PO 4 ) 3 cathodes is challenged by multielectron‐redox‐induced [VO 6 ] octahedral distortion, triggering abrupt phase transitions and severe mechanical degradation. Herein, we propose a bond‐order stabilization strategy to unlock high‐performance wide‐voltage NASICON cathodes. By substituting Ti 4+ (d 0 ) for V 3+ (d 2 ) in the Ti‐substituted NASICON phosphate with an equimolar V/Ti ratio (NVTP) framework, we markedly reduce the π* antibonding occupancy throughout cycling, tailoring the Ti─O bond‐order variation to only 6% (vs. 21% in V─O). Theoretical calculation, in situ characterizations, and geometric phase analysis reveal that this bond‐order stabilization effectively suppresses octahedral distortion, transforms the phase transition into a sequential solid‐solution and biphasic mechanism with a mere 3.6% volume change, and weakens Na─O interactions to accelerate Na + transport. Consequently, the resulting NVTP cathode delivers exceptional rate capacities of 159 and 112 mA h g −1 at 1C and 35 C, and manifests superb cycling performance with 81.2% retention after 4000 cycles at 20 C across 1.2–3.9 V, outperforming state‐of‐the‐art wide‐voltage NASICON cathodes. Furthermore, it enables an ultra‐stable NVTP//NVTP symmetric full cell with 94.7% retention over 1000 cycles at 5 C. Ultimately, this work unlocks bond‐order stabilization as a broadly applicable molecular‐orbital design principle for high‐performance NASICON cathodes.",
+   "date": "2026-12-02",
+   "issue_date": "2026-12-01",
+   "url": "https://doi.org/10.1002/aenm.71904",
+   "venue": "Advanced Energy Materials",
+   "authors": [
+    "Wei‐Jun Jiang",
+    "Zi‐Mei Long",
+    "Chen Dai"
+   ],
+   "query": "NASICON cathode sodium",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-02"
   }
  }
 }
