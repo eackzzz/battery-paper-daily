@@ -6,13 +6,14 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-04 11:30 UTC　·　**今日新增**：0 篇　·　**累计收录**：46 篇
+**最近更新**：2026-12-05 04:11 UTC　·　**今日新增**：1 篇　·　**累计收录**：47 篇
 
 ---
 
 ## 今日新增
 
-今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
+- **[High-entropy engineering in polyanionic frameworks: Tailoring configurational entropy for high-performance sodium-ion battery cathodes](https://doi.org/10.1016/j.jechem.2026.11.040)**  
+  <sub>2026-12-04 · Journal of Energy Chemistry · Feng Jiang、Fengzhi Li、Cheng Liu 等</sub>  
 
 ---
 

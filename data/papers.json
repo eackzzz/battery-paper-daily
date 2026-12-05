@@ -802,6 +802,24 @@
    "query": "NASICON cathode sodium",
    "route": "聚阴离子",
    "first_seen": "2026-12-02"
+  },
+  "doi:10.1016/j.jechem.2026.11.040": {
+   "key": "doi:10.1016/j.jechem.2026.11.040",
+   "source": "Crossref",
+   "title": "High-entropy engineering in polyanionic frameworks: Tailoring configurational entropy for high-performance sodium-ion battery cathodes",
+   "abstract": "",
+   "date": "2026-12-04",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.jechem.2026.11.040",
+   "venue": "Journal of Energy Chemistry",
+   "authors": [
+    "Feng Jiang",
+    "Fengzhi Li",
+    "Cheng Liu"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-05"
   }
  }
 }
