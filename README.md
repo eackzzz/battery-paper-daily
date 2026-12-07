@@ -6,14 +6,13 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-06 03:46 UTC　·　**今日新增**：1 篇　·　**累计收录**：48 篇
+**最近更新**：2026-12-07 04:08 UTC　·　**今日新增**：0 篇　·　**累计收录**：48 篇
 
 ---
 
 ## 今日新增
 
-- **[Inactive-Element Chemistry and Spatially Selective Regulation in Sodium-Ion Layered Oxide Cathodes](https://doi.org/10.1016/j.ensm.2026.105716)**  
-  <sub>2026-12-05 · Energy Storage Materials · Meng Li、Yue Hu、Haoxiang Zhuo 等</sub>  
+今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
 
 ---
 
