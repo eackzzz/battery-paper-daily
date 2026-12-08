@@ -838,6 +838,24 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "层状氧化物",
    "first_seen": "2026-12-06"
+  },
+  "doi:10.1021/acsenergylett.6c03432": {
+   "key": "doi:10.1021/acsenergylett.6c03432",
+   "source": "Crossref",
+   "title": "Entropy-Driven Phosphate Electrolytes Enabled by Differentiated Multianion Coordination for Safe Ah-Level Sodium-Ion Pouch Cells",
+   "abstract": "The entropy effect can diversify ion solvation and interfacial chemistry, but its role in phosphate-based sodium-ion batteries remains unclear. Here, we develop a stepwise multianion strategy to construct entropy-driven phosphate-based electrolytes. The Na+-anion binding-energy hierarchy serves as a qualitative descriptor to guide anion selection within the phosphate-dominated solvation framework, where anions with differentiated coordination strengths are sequentially introduced to cooperatively regulate Na+ solvation. Spectroscopy and molecular dynamics simulations reveal that this strategy diversifies Na+ solvation configurations, elevates the configurational entropy of the first solvation shell, and accelerates Na+ desolvation. As a result, the optimized electrolyte enables Ah-level sodium-ion pouch cells that deliver 93.5% capacity retention after 300 cycles. The cells withstand nail-penetration tests without combustion or smoke emission, reaching a peak temperature of merely 51.5 °C. This work provides a mechanistic basis and practical design guidelines for developing intrinsically safe, entropy-driven phosphate electrolytes for sodium-ion batteries.",
+   "date": "2026-12-08",
+   "issue_date": "2026-12-07",
+   "url": "https://doi.org/10.1021/acsenergylett.6c03432",
+   "venue": "ACS Energy Letters",
+   "authors": [
+    "Zhiming Zhou",
+    "Guojun Chen",
+    "Zhijian Shao"
+   ],
+   "query": "sodium iron phosphate cathode",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-08"
   }
  }
 }
