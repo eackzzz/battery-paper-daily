@@ -6,15 +6,15 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-08 08:07 UTC　·　**今日新增**：1 篇　·　**累计收录**：49 篇
+**最近更新**：2026-12-09 07:35 UTC　·　**今日新增**：1 篇　·　**累计收录**：50 篇
 
 ---
 
 ## 今日新增
 
-- **[Entropy-Driven Phosphate Electrolytes Enabled by Differentiated Multianion Coordination for Safe Ah-Level Sodium-Ion Pouch Cells](https://doi.org/10.1021/acsenergylett.6c03432)**  
-  <sub>2026-12-08 · ACS Energy Letters · Zhiming Zhou、Guojun Chen、Zhijian Shao 等（期刊期次 2026-12-07）</sub>  
-  > The entropy effect can diversify ion solvation and interfacial chemistry, but its role in phosphate-based sodium-ion batteries remains unclear. Here, we develop a stepwise multianion strategy to construct entropy-driven phosphate-based elec…
+- **[Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning](https://arxiv.org/abs/2612.12839)**  
+  <sub>2026-12-08 · arXiv preprint · Xuyu Dong、Biao Ran、Ye Wei 等</sub>  
+  > Sodium-ion batteries are widely regarded as one of the most promising next-generation energy-storage technologies, yet overcoming the long-standing trade-off between capacity and cycling stability remains a central challenge in multicompone…
 
 ---
 
