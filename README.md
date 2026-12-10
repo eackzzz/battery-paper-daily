@@ -6,15 +6,19 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-09 07:35 UTC　·　**今日新增**：1 篇　·　**累计收录**：50 篇
+**最近更新**：2026-12-10 11:12 UTC　·　**今日新增**：2 篇　·　**累计收录**：52 篇
 
 ---
 
 ## 今日新增
 
-- **[Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning](https://arxiv.org/abs/2612.12839)**  
-  <sub>2026-12-08 · arXiv preprint · Xuyu Dong、Biao Ran、Ye Wei 等</sub>  
-  > Sodium-ion batteries are widely regarded as one of the most promising next-generation energy-storage technologies, yet overcoming the long-standing trade-off between capacity and cycling stability remains a central challenge in multicompone…
+- **[Decoupling Deep Redox From Detrimental High‐Voltage Phase Transition via Dynamic Hetero‐Ion Migration for High‐Energy Sodium‐Ion Batteries](https://doi.org/10.1002/aenm.71912)**  
+  <sub>2026-12-09 · Advanced Energy Materials · Jinze Guo、Yufan Xia、Xiaochong Zhou 等（期刊期次 2026-12-09）</sub>  
+  > O3 layered oxides are attractive for sodium‐ion batteries (SIBs) due to their high theoretical capacity and compatibility with existing lithium‐ion cathode manufacturing. However, the practical application is limited by the intrinsic coupli…
+
+- **[Constructing Dynamically Stable Conformal Interfaces for High‐Rate and Long‐Life Layered Oxide Cathode‐Based Solid‐State Sodium Batteries](https://doi.org/10.1002/adfm.80143)**  
+  <sub>2026-12-09 · Advanced Functional Materials · Taiguang Li、Butian Chen、Dongxu Zhou 等（期刊期次 2026-12-09）</sub>  
+  > Solid‐state sodium‐metal batteries (SSSBs) assembled with high‐capacity layered oxide cathodes hold immense potential for advanced energy storage systems. However, severe contact loss at the solid–solid anode interface during repeated Na pl…
 
 ---
 

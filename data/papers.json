@@ -873,6 +873,42 @@
    "query": "abs:sodium AND abs:cathode",
    "route": "其他",
    "first_seen": "2026-12-09"
+  },
+  "doi:10.1002/aenm.71912": {
+   "key": "doi:10.1002/aenm.71912",
+   "source": "Crossref",
+   "title": "Decoupling Deep Redox From Detrimental High‐Voltage Phase Transition via Dynamic Hetero‐Ion Migration for High‐Energy Sodium‐Ion Batteries",
+   "abstract": "O3 layered oxides are attractive for sodium‐ion batteries (SIBs) due to their high theoretical capacity and compatibility with existing lithium‐ion cathode manufacturing. However, the practical application is limited by the intrinsic coupling between redox activity and voltage‐driven phase transitions, as accessing deep redox activity requires high‐voltage charging, which inevitably triggers irreversible phase evolution. Here, we break this interdependence by introducing Zn as a hetero‐ion into O3‐NaNi 0.33 Mn 0.33 Fe 0.33 O 2 , enabling reversible phase transitions at reduced voltages and higher capacity under practical low‐voltage operation. During cycling, Zn reversibly shuttles between the Na layer and transition‐metal slabs, acting as an atomic‐scale elastic regulator that stabilizes the O3 framework. This lowers energy barriers and promotes shallow phase transitions for both cationic (Ni 2+ /Ni (3+n)+ ) and anionic (O 2– /(O 2 ) n− ) deep redox. Consequently, the material delivers 35.8% higher capacity than the pristine counterpart, an energy density of 518.57 Wh kg −1 , and exceptional intrinsic thermal resilience in fully charged 2.89 Ah pouch cells, with no thermal runaway under abusive conditions. These findings demonstrate that dynamic, reversible hetero‐ion migration can decouple deep redox from detrimental high‐voltage phase transitions, offering a general design principle for high‐energy SIBs.",
+   "date": "2026-12-09",
+   "issue_date": "2026-12-09",
+   "url": "https://doi.org/10.1002/aenm.71912",
+   "venue": "Advanced Energy Materials",
+   "authors": [
+    "Jinze Guo",
+    "Yufan Xia",
+    "Xiaochong Zhou"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-10"
+  },
+  "doi:10.1002/adfm.80143": {
+   "key": "doi:10.1002/adfm.80143",
+   "source": "Crossref",
+   "title": "Constructing Dynamically Stable Conformal Interfaces for High‐Rate and Long‐Life Layered Oxide Cathode‐Based Solid‐State Sodium Batteries",
+   "abstract": "Solid‐state sodium‐metal batteries (SSSBs) assembled with high‐capacity layered oxide cathodes hold immense potential for advanced energy storage systems. However, severe contact loss at the solid–solid anode interface during repeated Na plating and stripping processes triggers rapid dendrite growth and premature cell failure. This interfacial degradation is particularly exacerbated under high‐rate conditions due to sluggish interfacial kinetics, fundamentally bottlenecking their practical application. To address this critical challenge, we propose a lattice‐strain‐induced chemical bonding strategy for high‐rate anode interface modifications. This approach constructs a dynamically stable conformal interface designed to fundamentally regulate interfacial contact and metallic Na deposition. Specifically, tensile‐strained Na 3 Zr 2 Si 2 PO 12 induced by CuF 2 doping directly bonds with the deposited CuF 2 interfacial layer via Zr‐F‐Cu bonds. The resulting chemo‐mechanical coupling seamlessly accommodates the volume fluctuations of metallic Na without delamination. Consequently, the modified NZSP achieves a high critical current density of 4.0 mA cm −2 and delivers continuous cycling stability for 10 000 h at 0.2 mA cm −2 . Furthermore, full cells utilizing a high‐capacity P2‐type Na 0.73 Ni 0.22 Fe 0.22 Mn 0.43 O 2 cathode retain 81.4% of their initial capacity over 1200 cycles at a high rate of 2C. This strain‐driven strategy provides a highly viable pathway to resolve dynamic solid–solid interfacial instability, advancing the development of high‐rate and high‐energy‐density SSSBs.",
+   "date": "2026-12-09",
+   "issue_date": "2026-12-09",
+   "url": "https://doi.org/10.1002/adfm.80143",
+   "venue": "Advanced Functional Materials",
+   "authors": [
+    "Taiguang Li",
+    "Butian Chen",
+    "Dongxu Zhou"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-10"
   }
  }
 }
