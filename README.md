@@ -6,13 +6,15 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-13 09:57 UTC　·　**今日新增**：0 篇　·　**累计收录**：52 篇
+**最近更新**：2026-12-14 10:37 UTC　·　**今日新增**：1 篇　·　**累计收录**：53 篇
 
 ---
 
 ## 今日新增
 
-今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
+- **[Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode](https://doi.org/10.1002/adma.76129)**  
+  <sub>2026-12-14 · Advanced Materials · Zehao Cui、Chen Liu、Andrei Dolocan 等（期刊期次 2026-12-14）</sub>  
+  > Crossover effect is a fundamental degradation mechanism in sodium (Na)‐ion batteries. However, a quantitative, comprehensive understanding of how transition‐metal (TM) ions and electrolyte decomposition species affect the interphase chemist…
 
 ---
 
