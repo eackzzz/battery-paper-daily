@@ -927,6 +927,24 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "其他",
    "first_seen": "2026-12-14"
+  },
+  "doi:10.1021/acsnano.6c16732": {
+   "key": "doi:10.1021/acsnano.6c16732",
+   "source": "Crossref",
+   "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+   "abstract": "Expanding the operating voltage window significantly boosts the specific capacity of Na2/3Ni1/3Mn2/3O2; however, the severe P2–O2 phase transition at high voltages leads to rapid performance degradation due to massive volume fluctuations and uncontrolled anionic redox reactions. This study proposes a dual-modification strategy that employs interlayer Li+ pillars in conjunction with a highly covalent sodium-salt interfacial modification. Within the bulk structure, the Coulombic attraction of interlayer Li+ reinforces the lattice stability and effectively suppresses the gliding of transition-metal layers. This modification transforms the drastic P2–O2 transition into a highly reversible, low-strain Z-phase transition, thereby preserving structural integrity. At the interface, the highly covalent modification layer enhances the confinement of lattice oxygen through orbital hybridization, converting disordered anionic redox into ordered peroxide-like species (O22–) redox. Benefiting from this synergistic bulk-interface stabilization mechanism, the modified cathode significantly mitigates lattice distortion and structural pulverization. Consequently, it achieves a high reversible capacity of 142.6 mAh g–1 and maintains a capacity retention of 78% after 1000 cycles at 10 C.",
+   "date": "2026-12-14",
+   "issue_date": "2026-12-14",
+   "url": "https://doi.org/10.1021/acsnano.6c16732",
+   "venue": "ACS Nano",
+   "authors": [
+    "Ling Li",
+    "Zihao Li",
+    "Zhen Li"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-15"
   }
  }
 }
