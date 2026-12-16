@@ -6,15 +6,15 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-15 16:36 UTC　·　**今日新增**：1 篇　·　**累计收录**：54 篇
+**最近更新**：2026-12-16 10:09 UTC　·　**今日新增**：1 篇　·　**累计收录**：55 篇
 
 ---
 
 ## 今日新增
 
-- **[Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries](https://doi.org/10.1021/acsnano.6c16732)**  
-  <sub>2026-12-14 · ACS Nano · Ling Li、Zihao Li、Zhen Li 等（期刊期次 2026-12-14）</sub>  
-  > Expanding the operating voltage window significantly boosts the specific capacity of Na2/3Ni1/3Mn2/3O2; however, the severe P2–O2 phase transition at high voltages leads to rapid performance degradation due to massive volume fluctuations an…
+- **[Chemical Control of Topotactic and Multistep Pathways to Sodium Layered Oxides](https://doi.org/10.1021/jacs.6c19069)**  
+  <sub>2026-12-15 · Journal of the American Chemical Society · Anika Tabassum Promi、Junyi Yao、Rupayan Ghosh 等（期刊期次 2026-12-15）</sub>  
+  > Calcination pathway control is critical for the scalable synthesis of sodium layered oxide cathodes. Here, we show that the compatibility between precursor chemistry and sodium source governs phase evolution during the formation of O3-type…
 
 ---
 

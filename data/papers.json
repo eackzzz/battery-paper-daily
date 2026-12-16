@@ -945,6 +945,24 @@
    "query": "sodium-ion battery cathode layered oxide",
    "route": "层状氧化物",
    "first_seen": "2026-12-15"
+  },
+  "doi:10.1021/jacs.6c19069": {
+   "key": "doi:10.1021/jacs.6c19069",
+   "source": "Crossref",
+   "title": "Chemical Control of Topotactic and Multistep Pathways to Sodium Layered Oxides",
+   "abstract": "Calcination pathway control is critical for the scalable synthesis of sodium layered oxide cathodes. Here, we show that the compatibility between precursor chemistry and sodium source governs phase evolution during the formation of O3-type layered cathodes. Phase-pure oxyhydroxide-like precursors retain layered structural order during reaction with NaOH, supporting a topotactic-like transformation into layered oxides despite overlapping precursor transformation and sodiation, while preserving particle integrity. In contrast, mixed-phase hydroxide/oxyhydroxide precursors lose layered order during heating and follow a multistep pathway with NaOH, accompanied by impurity retention, particle fragmentation, and poor electrochemical reversibility. These contrasting pathways are linked to differences in precursor phase purity, morphology, and redox evolution. Importantly, replacing NaOH with Na2CO3 delays substantial Na incorporation relative to precursor decomposition, enabling even mixed-phase precursors to form layered cathodes through a more favorable reaction pathway. These findings identify precursor–sodium source compatibility as a key design factor governing synthesis–structure–processing correlations in sodium-ion cathode calcination and underscore the need for tailored calcination strategies based on precursor design.",
+   "date": "2026-12-15",
+   "issue_date": "2026-12-15",
+   "url": "https://doi.org/10.1021/jacs.6c19069",
+   "venue": "Journal of the American Chemical Society",
+   "authors": [
+    "Anika Tabassum Promi",
+    "Junyi Yao",
+    "Rupayan Ghosh"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-16"
   }
  }
 }
