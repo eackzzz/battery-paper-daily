@@ -963,6 +963,42 @@
    "query": "sodium-ion battery cathode layered oxide",
    "route": "层状氧化物",
    "first_seen": "2026-12-16"
+  },
+  "doi:10.1002/adfm.79745": {
+   "key": "doi:10.1002/adfm.79745",
+   "source": "Crossref",
+   "title": "Na Vacancies and [FeO 6 ] Pillars Synergistically Boost Sodium Storage in Iron‐Rich Nonstoichiometric Na 4‐2x Fe 3+x (PO 4 ) 2 P 2 O 7 Cathode",
+   "abstract": "Iron‐based mixed phosphate Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 is a promising cathode material for sodium‐ion batteries owing to its low cost and excellent structural stability. Nevertheless, its application is constrained by the formation of inactive maricite‐type NaFePO 4 (m‐NFP) impurities and intrinsically low electronic conductivity. Current research improves phase purity via designing iron‐deficient systems through tuning the Na/Fe ratio, as exemplified by Na 4 Fe 3‐x (PO 4 ) 2 P 2 O 7 . In contrast, systematic exploration of iron‐rich regulation strategies (Na 4‐y Fe 3+x (PO 4 ) 2 P 2 O 7 ) remains limited. Herein, an iron‐rich nonstoichiometric design is proposed, and Na 3.7 Fe 3.15 (PO 4 ) 2 P 2 O 7 /C is synthesized. It reveals that excess Fe preferentially occupies the Na4 site and induces the Na3 vacancies to maintain charge neutrality, reconstructing the local Fe‐O environment, modifying the local electronic structure around Fe, and narrowing the band gap. Concurrently, Na vacancies reduce the Na + migration barrier, while the additional [FeO 6 ] octahedra serve as structural pillars to suppress lattice strain during desodiation, decreasing the cathode volume variation from 4.18% to 3.89%. The optimized iron‐rich cathode delivers an excellent rate capability (85.9 mAh g −1 at 20C) and outstanding long‐term cycling stability (80.6% capacity retention after 7000 cycles at 20C). This study demonstrates the potential of iron‐rich nonstoichiometric modulation for electrochemical enhancement and provides new insights into the design of sodium‐ion battery cathodes.",
+   "date": "2026-12-16",
+   "issue_date": "2026-12-16",
+   "url": "https://doi.org/10.1002/adfm.79745",
+   "venue": "Advanced Functional Materials",
+   "authors": [
+    "Weichen Xu",
+    "Haijun Xia",
+    "Hao Wu"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-17"
+  },
+  "doi:10.1002/anie.1619045": {
+   "key": "doi:10.1002/anie.1619045",
+   "source": "Crossref",
+   "title": "Application‐Oriented Discovery of Prussian Blue Analogue Catalysts for Urea Electrolysis via Multi‐Task Learning and Pareto Screening",
+   "abstract": "Urea electrolysis can reduce the anodic energy demand for hydrogen production, yet catalyst discovery has largely been formulated as a single‐objective search for high urea oxidation reaction (UOR) activity. This overlooks the coupled nature of UOR and oxygen evolution reaction (OER) and the fact that different feed conditions require distinct balances between the two reactions. Here we address such an application‐dependent problem by integrating paired UOR/OER measurements, multi‐task learning, and Pareto screening across a multi‐metallic Prussian blue analogue composition space. An XGBoost‐based multi‐task model captured the related but distinct responses of the two reactions, outperforming single‐task baselines and achieving cross‐validated coefficient of determination ( R 2 ) values of 0.819 ± 0.013 for UOR and 0.754 ± 0.035 for OER (mean ± standard deviation). Pareto screening separated the candidates into UOR‐selective catalysts for stable, urea‐rich feeds and dual‐active catalysts better suited to conditions with fluctuating urea availability or complex matrices that can constrain UOR. Representative catalysts operated at 1.271–1.354 V versus the reversible hydrogen electrode (RHE) at 10 mA cm– 2 and showed distinct reaction and concentration–response profiles. A representative dual‐active catalyst sustained 100 h of electrolysis at 100 mA cm −2 in real urine. These results establish an application‐oriented framework for multi‐objective electrocatalyst discovery.",
+   "date": "2026-12-16",
+   "issue_date": "2026-12-16",
+   "url": "https://doi.org/10.1002/anie.1619045",
+   "venue": "Angewandte Chemie International Edition",
+   "authors": [
+    "Hou‐Wei Zeng",
+    "Tian‐Wei Hua",
+    "Liang Li"
+   ],
+   "query": "Prussian blue analogue sodium cathode",
+   "route": "普鲁士蓝",
+   "first_seen": "2026-12-17"
   }
  }
 }

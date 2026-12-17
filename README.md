@@ -6,15 +6,19 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-16 10:09 UTC　·　**今日新增**：1 篇　·　**累计收录**：55 篇
+**最近更新**：2026-12-17 03:08 UTC　·　**今日新增**：2 篇　·　**累计收录**：57 篇
 
 ---
 
 ## 今日新增
 
-- **[Chemical Control of Topotactic and Multistep Pathways to Sodium Layered Oxides](https://doi.org/10.1021/jacs.6c19069)**  
-  <sub>2026-12-15 · Journal of the American Chemical Society · Anika Tabassum Promi、Junyi Yao、Rupayan Ghosh 等（期刊期次 2026-12-15）</sub>  
-  > Calcination pathway control is critical for the scalable synthesis of sodium layered oxide cathodes. Here, we show that the compatibility between precursor chemistry and sodium source governs phase evolution during the formation of O3-type…
+- **[Na Vacancies and \[FeO 6 \] Pillars Synergistically Boost Sodium Storage in Iron‐Rich Nonstoichiometric Na 4‐2x Fe 3+x (PO 4 ) 2 P 2 O 7 Cathode](https://doi.org/10.1002/adfm.79745)**  
+  <sub>2026-12-16 · Advanced Functional Materials · Weichen Xu、Haijun Xia、Hao Wu 等（期刊期次 2026-12-16）</sub>  
+  > Iron‐based mixed phosphate Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 is a promising cathode material for sodium‐ion batteries owing to its low cost and excellent structural stability. Nevertheless, its application is constrained by the formation of inact…
+
+- **[Application‐Oriented Discovery of Prussian Blue Analogue Catalysts for Urea Electrolysis via Multi‐Task Learning and Pareto Screening](https://doi.org/10.1002/anie.1619045)**  
+  <sub>2026-12-16 · Angewandte Chemie International Edition · Hou‐Wei Zeng、Tian‐Wei Hua、Liang Li 等（期刊期次 2026-12-16）</sub>  
+  > Urea electrolysis can reduce the anodic energy demand for hydrogen production, yet catalyst discovery has largely been formulated as a single‐objective search for high urea oxidation reaction (UOR) activity. This overlooks the coupled natur…
 
 ---
 
