@@ -6,19 +6,14 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-17 03:08 UTC　·　**今日新增**：2 篇　·　**累计收录**：57 篇
+**最近更新**：2026-12-18 02:05 UTC　·　**今日新增**：1 篇　·　**累计收录**：58 篇
 
 ---
 
 ## 今日新增
 
-- **[Na Vacancies and \[FeO 6 \] Pillars Synergistically Boost Sodium Storage in Iron‐Rich Nonstoichiometric Na 4‐2x Fe 3+x (PO 4 ) 2 P 2 O 7 Cathode](https://doi.org/10.1002/adfm.79745)**  
-  <sub>2026-12-16 · Advanced Functional Materials · Weichen Xu、Haijun Xia、Hao Wu 等（期刊期次 2026-12-16）</sub>  
-  > Iron‐based mixed phosphate Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 is a promising cathode material for sodium‐ion batteries owing to its low cost and excellent structural stability. Nevertheless, its application is constrained by the formation of inact…
-
-- **[Application‐Oriented Discovery of Prussian Blue Analogue Catalysts for Urea Electrolysis via Multi‐Task Learning and Pareto Screening](https://doi.org/10.1002/anie.1619045)**  
-  <sub>2026-12-16 · Angewandte Chemie International Edition · Hou‐Wei Zeng、Tian‐Wei Hua、Liang Li 等（期刊期次 2026-12-16）</sub>  
-  > Urea electrolysis can reduce the anodic energy demand for hydrogen production, yet catalyst discovery has largely been formulated as a single‐objective search for high urea oxidation reaction (UOR) activity. This overlooks the coupled natur…
+- **[Na4Fe3(PO4)2P2O7 Cathode Materials: A Promising Polyanionic Cathode for Low-Cost and Long-Life Sodium-Ion Batteries](https://doi.org/10.1016/j.nanoen.2026.112719)**  
+  <sub>2026-12-18 · Nano Energy · Chunliang Pan、Jing Chen、Jiawei Deng 等</sub>  
 
 ---
 

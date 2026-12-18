@@ -999,6 +999,24 @@
    "query": "Prussian blue analogue sodium cathode",
    "route": "普鲁士蓝",
    "first_seen": "2026-12-17"
+  },
+  "doi:10.1016/j.nanoen.2026.112719": {
+   "key": "doi:10.1016/j.nanoen.2026.112719",
+   "source": "Crossref",
+   "title": "Na4Fe3(PO4)2P2O7 Cathode Materials: A Promising Polyanionic Cathode for Low-Cost and Long-Life Sodium-Ion Batteries",
+   "abstract": "",
+   "date": "2026-12-18",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.nanoen.2026.112719",
+   "venue": "Nano Energy",
+   "authors": [
+    "Chunliang Pan",
+    "Jing Chen",
+    "Jiawei Deng"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-18"
   }
  }
 }
