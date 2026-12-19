@@ -6,14 +6,15 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-18 02:05 UTC　·　**今日新增**：1 篇　·　**累计收录**：58 篇
+**最近更新**：2026-12-19 01:57 UTC　·　**今日新增**：1 篇　·　**累计收录**：59 篇
 
 ---
 
 ## 今日新增
 
-- **[Na4Fe3(PO4)2P2O7 Cathode Materials: A Promising Polyanionic Cathode for Low-Cost and Long-Life Sodium-Ion Batteries](https://doi.org/10.1016/j.nanoen.2026.112719)**  
-  <sub>2026-12-18 · Nano Energy · Chunliang Pan、Jing Chen、Jiawei Deng 等</sub>  
+- **[Microstructural Origins and Design of Stable NaSICON Membranes for Aqueous Flow Batteries](https://doi.org/10.1002/aenm.71754)**  
+  <sub>2026-12-18 · Advanced Energy Materials · Zhengwu Fang、Kang‐Ting Tseng、Andrew Ogrinc 等（期刊期次 2026-12-18）</sub>  
+  > NaSICON (Na 1+ x Zr 2 Si x P 3– x O 12 ), a long‐established solid electrolyte, is experiencing a renaissance as a selective ion‐exchange membrane for aqueous redox flow batteries. However, its practical use is constrained by chemical insta…
 
 ---
 

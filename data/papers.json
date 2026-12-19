@@ -1017,6 +1017,24 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "聚阴离子",
    "first_seen": "2026-12-18"
+  },
+  "doi:10.1002/aenm.71754": {
+   "key": "doi:10.1002/aenm.71754",
+   "source": "Crossref",
+   "title": "Microstructural Origins and Design of Stable NaSICON Membranes for Aqueous Flow Batteries",
+   "abstract": "NaSICON (Na 1+ x Zr 2 Si x P 3– x O 12 ), a long‐established solid electrolyte, is experiencing a renaissance as a selective ion‐exchange membrane for aqueous redox flow batteries. However, its practical use is constrained by chemical instability due to impurity phases, mechanical integrity, and grain‐boundary resistance. Here, we uncover the microstructural origins of these limitations using cryogenic STEM and 3D FIB‐SEM, revealing that glassy intergranular phase and coarse ZrO 2 grains govern ion blocking, crack initiation, and dissolution in electrolytes. Guided by these insights, we design a glass‐free, nanocrystalline NaSICON microstructure with nanoscale ZrO 2 inclusions via a solution‐assisted solid‐state reaction. This microstructure holds atomically coherent grain boundaries, greatly enhanced ionic conductivity and mechanical integrity, and highly improved chemical stability in KCl electrolytes with increased solubility of redox‐active species in flow cells. Our results establish new microstructural design principles for NaSICON and provide a pathway toward durable, high‐performance membranes for next‐generation aqueous energy storage.",
+   "date": "2026-12-18",
+   "issue_date": "2026-12-18",
+   "url": "https://doi.org/10.1002/aenm.71754",
+   "venue": "Advanced Energy Materials",
+   "authors": [
+    "Zhengwu Fang",
+    "Kang‐Ting Tseng",
+    "Andrew Ogrinc"
+   ],
+   "query": "NASICON cathode sodium",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-19"
   }
  }
 }
