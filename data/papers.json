@@ -1035,6 +1035,42 @@
    "query": "NASICON cathode sodium",
    "route": "聚阴离子",
    "first_seen": "2026-12-19"
+  },
+  "doi:10.1021/jacs.6c22322": {
+   "key": "doi:10.1021/jacs.6c22322",
+   "source": "Crossref",
+   "title": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
+   "abstract": "Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate how interfacial hydration initiates and drives the structural degradation of Na2+2δFe2−δ(SO4)3 (NFS) cathode. Atmosphere-decoupling experiments identify H2O, rather than O2 or CO2, as the dominant degradation trigger. Time-resolved structural characterization and atomistic simulations reveal that interfacial hydration initially perturbs the local Na coordination environment near the surface, induces rearrangement of the Na sublattice, and is accompanied by a progressive loss of local Fe–O coordination order. As hydration proceeds, these localized perturbations further trigger Na/Fe redistribution and multiphase reconstruction, leading to the formation of Na2Fe(SO4)2·4H2O, Na6Fe(SO4)4, and related products. The resulting multiphase structure and interfacial disorder jointly impede ionic and electronic transport, ultimately leading to irreversible structural and electrochemical degradation. These results suggest that stabilizing the hydration-sensitive near-surface coordination environment could interrupt degradation at its origin. We therefore use redox-inactive Zn2+ as an isovalent Fe-site modifier and introduce it preferentially into this region by ion exchange, establishing a surface-enriched compositional gradient while largely preserving the Fe-redox-active bulk framework. The Zn gradient regulates localized interfacial hydration, suppresses multiphase reconstruction, and markedly enhances electrochemical durability, enabling 86.6% capacity retention after 4000 cycles at 5 C and preserving the alluaudite phase after 96 h, even at 60% relative humidity. These findings show that selectively stabilizing the regions where moisture-induced degradation originates offers an effective strategy for improving the environmental stability of polyanionic electrodes.",
+   "date": "2026-12-22",
+   "issue_date": "2026-12-21",
+   "url": "https://doi.org/10.1021/jacs.6c22322",
+   "venue": "Journal of the American Chemical Society",
+   "authors": [
+    "Fang Dong",
+    "Minwen Yang",
+    "Yi Pei"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-23"
+  },
+  "doi:10.1021/jacs.6c17796": {
+   "key": "doi:10.1021/jacs.6c17796",
+   "source": "Crossref",
+   "title": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries",
+   "abstract": "The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly acute in sodium–sulfur batteries due to severe temperature-accelerated polysulfide dissolution. Here, we harness the inherent reactivity of polysulfides with electrophilic electrolyte molecules to generate in situ a thermally stable CEI. We reveal that the molecular structure of these additives dictates both the reaction kinetics and pathways, which in turn govern the structural and thermal stability of the resulting interphase. Through a kinetically slower, but multipathway, reaction incorporating both nucleophilic ring-opening and radical-driven double-bond polymerization, our engineered electrolyte generates a thin and organic-dominated CEI layer. This polymeric network provides exceptional spatial confinement of polysulfides without sacrificing facile Na+ transport kinetics. As a result, the reaction-driven interphase surpasses traditional inorganic-rich passivation, enabling highly reversible, long-term cycling at temperatures up to 60 °C and effectively mitigating self-discharge during extensive calendar aging at 45 °C. Integrating machine-learning-guided molecular design with macroscopic battery performance, this work provides a transformative blueprint for stabilizing thermally resilient conversion-type batteries.",
+   "date": "2026-12-22",
+   "issue_date": "2026-12-22",
+   "url": "https://doi.org/10.1021/jacs.6c17796",
+   "venue": "Journal of the American Chemical Society",
+   "authors": [
+    "Tianxing Lai",
+    "Biyu Jin",
+    "Andrei Dolocan"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "其他",
+   "first_seen": "2026-12-23"
   }
  }
 }

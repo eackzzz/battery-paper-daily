@@ -6,13 +6,19 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-22 03:45 UTC　·　**今日新增**：0 篇　·　**累计收录**：59 篇
+**最近更新**：2026-12-23 03:13 UTC　·　**今日新增**：2 篇　·　**累计收录**：61 篇
 
 ---
 
 ## 今日新增
 
-今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
+- **[Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries](https://doi.org/10.1021/jacs.6c22322)**  
+  <sub>2026-12-22 · Journal of the American Chemical Society · Fang Dong、Minwen Yang、Yi Pei 等（期刊期次 2026-12-21）</sub>  
+  > Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate…
+
+- **[Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries](https://doi.org/10.1021/jacs.6c17796)**  
+  <sub>2026-12-22 · Journal of the American Chemical Society · Tianxing Lai、Biyu Jin、Andrei Dolocan 等（期刊期次 2026-12-22）</sub>  
+  > The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly ac…
 
 ---
 
