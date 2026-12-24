@@ -6,19 +6,22 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-23 03:13 UTC　·　**今日新增**：2 篇　·　**累计收录**：61 篇
+**最近更新**：2026-12-24 03:06 UTC　·　**今日新增**：3 篇　·　**累计收录**：66 篇
 
 ---
 
 ## 今日新增
 
-- **[Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries](https://doi.org/10.1021/jacs.6c22322)**  
-  <sub>2026-12-22 · Journal of the American Chemical Society · Fang Dong、Minwen Yang、Yi Pei 等（期刊期次 2026-12-21）</sub>  
-  > Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate…
+- **[Electronic-Structure Reconfiguration Suppresses Jahn–Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes](https://doi.org/10.1021/acsnano.6c17961)**  
+  <sub>2026-12-23 · ACS Nano · Jiaqi Wang、Weiqi Song、Junhua Zhou 等（期刊期次 2026-12-23）</sub>  
+  > Mn-based layered oxides are candidate cathode materials for sodium-ion batteries, but their practical energy output remains limited by voltage decay associated with Jahn–Teller-active Mn3+. The resulting asymmetric Mn–O electron localizatio…
 
-- **[Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries](https://doi.org/10.1021/jacs.6c17796)**  
-  <sub>2026-12-22 · Journal of the American Chemical Society · Tianxing Lai、Biyu Jin、Andrei Dolocan 等（期刊期次 2026-12-22）</sub>  
-  > The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly ac…
+- **[Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes](https://doi.org/10.1002/anie.6595575)**  
+  <sub>2026-12-23 · Angewandte Chemie International Edition · Huachao Yang、Chenran Miao、Xiaowei Liu 等（期刊期次 2026-12-23）</sub>  
+  > The intrinsic air instability of layered oxide cathodes remains a critical barrier to the practical advancement of high‐energy‐density sodium‐ion batteries. Existing strategies mainly focus on moisture shielding or mitigating subsequent Na…
+
+- **[Gradient Oxygen Vacancies Enabling Ultra-high Rate Performance in O3-type Sodium-ion Layered Oxide Cathodes](https://doi.org/10.1016/j.ensm.2026.105757)**  
+  <sub>2026-12-23 · Energy Storage Materials · Zongchang Li、Junhao Zhu、Xiaonan Zhang 等</sub>  
 
 ---
 

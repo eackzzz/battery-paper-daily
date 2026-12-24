@@ -1071,6 +1071,96 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "其他",
    "first_seen": "2026-12-23"
+  },
+  "doi:10.1021/acsnano.6c17961": {
+   "key": "doi:10.1021/acsnano.6c17961",
+   "source": "Crossref",
+   "title": "Electronic-Structure Reconfiguration Suppresses Jahn–Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes",
+   "abstract": "Mn-based layered oxides are candidate cathode materials for sodium-ion batteries, but their practical energy output remains limited by voltage decay associated with Jahn–Teller-active Mn3+. The resulting asymmetric Mn–O electron localization distorts the MnO6 octahedra, destabilizing lattice oxygen and promoting Mn dissolution during cycling. Herein, we demonstrate that this degradation can be effectively suppressed by reconfiguring the Mn–O electronic structure. We developed a P2/O3 biphase Na0.66Mg0.1Cu0.1Ni0.3Mn0.5O2 cathode from P2–Na0.66Ni0.33Mn0.67O2, wherein the O3 domains establish a delocalized Mn–O network. Electronic-structure calculations, structural refinements, and bond-length analyses confirm that this network suppresses asymmetric charge localization and stabilizes symmetric MnO6 coordination. In situ Raman and X-ray absorption spectroscopies further validate that the symmetric Mn–O bonding environment remains robust during cycling, thereby enabling reversible oxygen and manganese redox reactions. Consequently, the cathode retained 98.4% of its capacity and 99.4% of its average discharge voltage after 100 cycles at 100 mA g–1. These findings reveal the relationship between Mn–O electronic-structure reconfiguration, Jahn–Teller distortion, and voltage stability in Mn-based sodium-ion cathodes.",
+   "date": "2026-12-23",
+   "issue_date": "2026-12-23",
+   "url": "https://doi.org/10.1021/acsnano.6c17961",
+   "venue": "ACS Nano",
+   "authors": [
+    "Jiaqi Wang",
+    "Weiqi Song",
+    "Junhua Zhou"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-24"
+  },
+  "doi:10.1002/anie.6595575": {
+   "key": "doi:10.1002/anie.6595575",
+   "source": "Crossref",
+   "title": "Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes",
+   "abstract": "The intrinsic air instability of layered oxide cathodes remains a critical barrier to the practical advancement of high‐energy‐density sodium‐ion batteries. Existing strategies mainly focus on moisture shielding or mitigating subsequent Na + deintercalation, whereas the initiating proton‐insertion process responsible for atmospheric degradation remains largely unexplored. Moreover, most previous evaluations are conducted under moisture‐only conditions, overlooking the coupled effects of H 2 O and CO 2 in realistic environments. Herein this work develops an adaptive proton‐blocking sodium‐layer strategy via guest‐cation engineering. Systematic guest‐cation screening identifies ammonium ions as an optimal interlayer regulator owing to their unique tetrahedral configuration and favorable compatibility with sodium layers. Ammonium ions preferentially occupy vulnerable near‐surface sodium sites to construct steric and electrostatic barriers against proton penetration while dynamically redistributing during initial cycling to function as adaptive pillars that stabilize layered framework. The engineered O3‐type cathode retains 95.4% of its capacity after 300 cycles following harsh CO 2 ‐rich humid exposure for 3 h, compared with 80.1% for pristine material. Pouch cells deliver 40.9% higher remaining capacity than counterparts after 700 cycles and 5 days of realistic air exposure. This strategy is also applicable to P2‐type sodium‐ion cathodes and potassium‐ion cathodes, establishing a general guest‐cation engineering paradigm for designing air‐stable layered oxide electrodes.",
+   "date": "2026-12-23",
+   "issue_date": "2026-12-23",
+   "url": "https://doi.org/10.1002/anie.6595575",
+   "venue": "Angewandte Chemie International Edition",
+   "authors": [
+    "Huachao Yang",
+    "Chenran Miao",
+    "Xiaowei Liu"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-24"
+  },
+  "doi:10.1016/j.ensm.2026.105757": {
+   "key": "doi:10.1016/j.ensm.2026.105757",
+   "source": "Crossref",
+   "title": "Gradient Oxygen Vacancies Enabling Ultra-high Rate Performance in O3-type Sodium-ion Layered Oxide Cathodes",
+   "abstract": "",
+   "date": "2026-12-23",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.ensm.2026.105757",
+   "venue": "Energy Storage Materials",
+   "authors": [
+    "Zongchang Li",
+    "Junhao Zhu",
+    "Xiaonan Zhang"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-24"
+  },
+  "doi:10.1021/acsenergylett.6c02516": {
+   "key": "doi:10.1021/acsenergylett.6c02516",
+   "source": "Crossref",
+   "title": "Advancing Room-Temperature Sodium Batteries with Layered Oxide Cathodes through Electrode/Electrolyte Interfacial Stabilization",
+   "abstract": "Interfacial instability limits the room-temperature operation of polymer-based sodium batteries. Here, we report the first demonstration of a solvent-free, additive-engineered 3 wt % 3-sulfolene (HSPE-S) or divinyl sulfone (HSPE-D) into solvent-free hybrid solid polymer electrolytes (HSPEs) comprising poly(vinylidene fluoride-co-hexafluoropropylene), N-butyl-N-methylpyrrolidinium bis(fluorosulfonyl)imide, and sodium bis(trifluoromethanesulfonyl)imide. Both additives improve sodium plating/stripping stability relative to the additive-free electrolyte. HSPE-S exhibits an ionic conductivity of 0.46 mS cm−1 at 30 °C. When assembled in battery cells with Na5/6[Ni1/3Mn1/6Fe1/6Ti1/3]O2 layered oxide cathodes and tested at ambient temperature, HSPE-S delivers approximately 124 and 110 mAh g−1 at C/40 and C/5, respectively, with stable reversible cycling. Electrochemical impedance spectroscopy coupled with distribution of relaxation times analysis reveals lower interfacial resistance and faster charge-transfer kinetics for HSPE-S than for HSPE-D, with comparable bulk resistances. These findings identify sulfone additive selection as a strategy for stabilizing interfaces in polymer-based sodium batteries.",
+   "date": "2026-12-23",
+   "issue_date": "2026-12-22",
+   "url": "https://doi.org/10.1021/acsenergylett.6c02516",
+   "venue": "ACS Energy Letters",
+   "authors": [
+    "Hamideh Darjazi",
+    "Leonardo Balducci",
+    "Rijul Bajaj"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-24"
+  },
+  "doi:10.1002/adfm.80424": {
+   "key": "doi:10.1002/adfm.80424",
+   "source": "Crossref",
+   "title": "Anion‐Enriched Solvation Chemistry Enables Stable 4.3 V Layered‐Oxide Anode‐Free Sodium Batteries",
+   "abstract": "Anode‐free sodium metal batteries (AFSMBs) offer high energy‐density potential but remain constrained by electrolyte instability and unfavorable interfacial chemistry at both high‐voltage cathodes and anode‐free interfaces. Here, we develop a solvation‐structure engineering strategy that couples weak solvent coordination with increased NaPF 6 concentration, thereby driving greater PF 6 − participation in the Na + solvation sheath. The optimized electrolyte, comprising 3.0 M NaPF 6 in a DME/DEE solvent mixture, promotes an anion‐enriched solvation structure, thereby reducing the proportion of free solvent molecules and improving oxidative stability. Accordingly, Na||NFM cells retain 84.1% of their initial capacity after 200 cycles, whereas anode‐free NFM||C@Al cells retain 80% after 100 cycles. More importantly, an NFM||HC pouch full cell employing the HCE retains 82.3% of its initial capacity after 300 cycles at an upper cutoff voltage of 4.2 V. These findings demonstrate the effectiveness of solvation‐structure regulation for simultaneously stabilizing high‐voltage cathodes and anode‐free interfaces, providing a viable electrolyte‐design strategy for high‐voltage AFSMBs.",
+   "date": "2026-12-23",
+   "issue_date": "2026-12-23",
+   "url": "https://doi.org/10.1002/adfm.80424",
+   "venue": "Advanced Functional Materials",
+   "authors": [
+    "Chuan Wang",
+    "Tao Su",
+    "Qihui Wang"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-24"
   }
  }
 }
