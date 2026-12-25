@@ -6,22 +6,21 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-24 03:06 UTC　·　**今日新增**：3 篇　·　**累计收录**：66 篇
+**最近更新**：2026-12-25 02:59 UTC　·　**今日新增**：3 篇　·　**累计收录**：69 篇
 
 ---
 
 ## 今日新增
 
-- **[Electronic-Structure Reconfiguration Suppresses Jahn–Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes](https://doi.org/10.1021/acsnano.6c17961)**  
-  <sub>2026-12-23 · ACS Nano · Jiaqi Wang、Weiqi Song、Junhua Zhou 等（期刊期次 2026-12-23）</sub>  
-  > Mn-based layered oxides are candidate cathode materials for sodium-ion batteries, but their practical energy output remains limited by voltage decay associated with Jahn–Teller-active Mn3+. The resulting asymmetric Mn–O electron localizatio…
+- **[Synergistic Steric–Electronic Regulation Suppresses Mn/Na Antisite Defects in High-Entropy NASICON Cathodes for Ultralong-Life Sodium-Ion Batteries](https://doi.org/10.1016/j.ensm.2026.105739)**  
+  <sub>2026-12-24 · Energy Storage Materials · Haiyang Cheng、Xing Shen、Yongqi Lai 等</sub>  
 
-- **[Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes](https://doi.org/10.1002/anie.6595575)**  
-  <sub>2026-12-23 · Angewandte Chemie International Edition · Huachao Yang、Chenran Miao、Xiaowei Liu 等（期刊期次 2026-12-23）</sub>  
-  > The intrinsic air instability of layered oxide cathodes remains a critical barrier to the practical advancement of high‐energy‐density sodium‐ion batteries. Existing strategies mainly focus on moisture shielding or mitigating subsequent Na…
+- **[Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes](https://doi.org/10.1002/aenm.72008)**  
+  <sub>2026-12-24 · Advanced Energy Materials · Ruochen Xu、Holger Geßwein、Ramon Zimmermanns 等（期刊期次 2026-12-24）</sub>  
+  > Mn‐Cu‐Fe‐based layered oxides offer a Ni‐free cathode alternative for Na‐ion batteries, where excluding the Mn 4+ /Mn 3+ redox pair improves long‐term stability but limits reversible capacity. Increasing Fe content can enhance capacity, yet…
 
-- **[Gradient Oxygen Vacancies Enabling Ultra-high Rate Performance in O3-type Sodium-ion Layered Oxide Cathodes](https://doi.org/10.1016/j.ensm.2026.105757)**  
-  <sub>2026-12-23 · Energy Storage Materials · Zongchang Li、Junhao Zhu、Xiaonan Zhang 等</sub>  
+- **[Balanced sodium storage kinetics and structural stability of Mn-vacancy rich cathode for sodium ion batteries](https://doi.org/10.1016/j.ensm.2026.105760)**  
+  <sub>2026-12-24 · Energy Storage Materials · Ruotong Li、Can Chen、Xi Guo 等</sub>  
 
 ---
 

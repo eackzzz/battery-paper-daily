@@ -1161,6 +1161,60 @@
    "query": "sodium-ion battery cathode layered oxide",
    "route": "层状氧化物",
    "first_seen": "2026-12-24"
+  },
+  "doi:10.1016/j.ensm.2026.105760": {
+   "key": "doi:10.1016/j.ensm.2026.105760",
+   "source": "Crossref",
+   "title": "Balanced sodium storage kinetics and structural stability of Mn-vacancy rich cathode for sodium ion batteries",
+   "abstract": "",
+   "date": "2026-12-24",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.ensm.2026.105760",
+   "venue": "Energy Storage Materials",
+   "authors": [
+    "Ruotong Li",
+    "Can Chen",
+    "Xi Guo"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "其他",
+   "first_seen": "2026-12-25"
+  },
+  "doi:10.1002/aenm.72008": {
+   "key": "doi:10.1002/aenm.72008",
+   "source": "Crossref",
+   "title": "Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes",
+   "abstract": "Mn‐Cu‐Fe‐based layered oxides offer a Ni‐free cathode alternative for Na‐ion batteries, where excluding the Mn 4+ /Mn 3+ redox pair improves long‐term stability but limits reversible capacity. Increasing Fe content can enhance capacity, yet its influence on phase formation and cation ordering remains insufficiently understood. Here we vary the Mn‐Fe ratio in Na 7/9 Mn 6/9‐x Cu 2/9 Fe 1/9+x O 2 and trace structural evolution during calcination. Ex situ and in situ diffraction show that Mn and Cu first form a P3‐type intermediate, whereas Fe enters the layered framework at higher temperatures with Na, driving Na‐rich O3‐type phase formation. Neutron diffraction and X‐ray absorption spectroscopy suggest that the suppression of long‐range Mn‐Cu ordering is associated with a decrease in the Mn 4+ /Cu 2+ ratio upon Fe substitution, despite little change in the average Mn oxidation state. Pair distribution function analysis shows that the orthorhombic P 222 1 model describes both the average and local structures of the initial Mn‐rich composition, whereas the average O3 model does not fully capture local coordination in the Fe‐rich composition (MCF423). After morphology engineering, MCF423 delivers superior full‐cell performance to the other two compositions. This compositional pathway provides a basis for controlling phase formation and cation ordering in Mn‐Cu‐Fe‐based layered oxide cathodes.",
+   "date": "2026-12-24",
+   "issue_date": "2026-12-24",
+   "url": "https://doi.org/10.1002/aenm.72008",
+   "venue": "Advanced Energy Materials",
+   "authors": [
+    "Ruochen Xu",
+    "Holger Geßwein",
+    "Ramon Zimmermanns"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-25"
+  },
+  "doi:10.1016/j.ensm.2026.105739": {
+   "key": "doi:10.1016/j.ensm.2026.105739",
+   "source": "Crossref",
+   "title": "Synergistic Steric–Electronic Regulation Suppresses Mn/Na Antisite Defects in High-Entropy NASICON Cathodes for Ultralong-Life Sodium-Ion Batteries",
+   "abstract": "",
+   "date": "2026-12-24",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.ensm.2026.105739",
+   "venue": "Energy Storage Materials",
+   "authors": [
+    "Haiyang Cheng",
+    "Xing Shen",
+    "Yongqi Lai"
+   ],
+   "query": "NASICON cathode sodium",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-25"
   }
  }
 }
