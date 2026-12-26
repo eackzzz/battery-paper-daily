@@ -1215,6 +1215,60 @@
    "query": "NASICON cathode sodium",
    "route": "聚阴离子",
    "first_seen": "2026-12-25"
+  },
+  "doi:10.1016/j.ensm.2026.105762": {
+   "key": "doi:10.1016/j.ensm.2026.105762",
+   "source": "Crossref",
+   "title": "From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes",
+   "abstract": "",
+   "date": "2026-12-25",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.ensm.2026.105762",
+   "venue": "Energy Storage Materials",
+   "authors": [
+    "Liming Zhang",
+    "Jian Lu",
+    "Han Qin"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-26"
+  },
+  "doi:10.1002/anie.3505402": {
+   "key": "doi:10.1002/anie.3505402",
+   "source": "Crossref",
+   "title": "Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries",
+   "abstract": "Manganese‐based polyanionic compounds are promising cathodes for sodium‐ion batteries (SIBs), yet their cycling stability is severely compromised by the intrinsic Jahn–Teller distortion (JTD) of Mn 3+ , which induces localized lattice strain and irreversible structural degradation. Developing crystalline‐amorphous heterostructures has emerged as an appealing strategy to simultaneously alleviate mechanical stress and modulate local electronic environments. Herein, we report the in situ construction of a bicontinuous topological network within Na 2 MnPO 4 F—characterized by amorphous phases interpenetrating crystalline grains—achieved via a defect‐reorganization strategy using a controlled vanadium substitution to concurrently modulate the JTD. We show that the V/vacancy‑rich amorphous phase provides interconnected fast sodium‑ion percolation channels and serves as a flexible matrix to buffer lattice strain. Critically, the crystalline‐amorphous heterointerfaces induce local crystal‑field distortion and charge redistribution, breaking the e g orbital degeneracy of Mn 3+ . This fundamentally suppresses the electronic driving force of the JTD and establishes an antiferromagnetic coupling network. The optimized Na 2 Mn 0.92 V 0.08 PO 4 F cathode retains 92.3% of its capacity after 500 cycles at 2 C (vs. 62.7% for pristine Na 2 MnPO 4 F) and 73.2% after 3000 cycles at 10 C. This strategy synergistically tailors the electronic structure and dissipates lattice stress, paving the way toward high‑stability manganese‑based polyanionic cathode materials for SIBs.",
+   "date": "2026-12-25",
+   "issue_date": "2026-12-24",
+   "url": "https://doi.org/10.1002/anie.3505402",
+   "venue": "Angewandte Chemie International Edition",
+   "authors": [
+    "Jiajia An",
+    "Qiang Wang",
+    "Hanlin Wang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-26"
+  },
+  "doi:10.1016/j.nanoen.2026.112748": {
+   "key": "doi:10.1016/j.nanoen.2026.112748",
+   "source": "Crossref",
+   "title": "High-Entropy Electronic Structure Drives Lattice Stress Release in Prussian Blue Analogues for Durable High-Voltage Aqueous Mn-Ion Batteries",
+   "abstract": "",
+   "date": "2026-12-25",
+   "issue_date": "",
+   "url": "https://doi.org/10.1016/j.nanoen.2026.112748",
+   "venue": "Nano Energy",
+   "authors": [
+    "Cong Li",
+    "Runming Zeng",
+    "Sha Luo"
+   ],
+   "query": "Prussian blue analogue sodium cathode",
+   "route": "普鲁士蓝",
+   "first_seen": "2026-12-26"
   }
  }
 }

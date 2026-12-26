@@ -6,21 +6,21 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-25 02:59 UTC　·　**今日新增**：3 篇　·　**累计收录**：69 篇
+**最近更新**：2026-12-26 02:51 UTC　·　**今日新增**：3 篇　·　**累计收录**：72 篇
 
 ---
 
 ## 今日新增
 
-- **[Synergistic Steric–Electronic Regulation Suppresses Mn/Na Antisite Defects in High-Entropy NASICON Cathodes for Ultralong-Life Sodium-Ion Batteries](https://doi.org/10.1016/j.ensm.2026.105739)**  
-  <sub>2026-12-24 · Energy Storage Materials · Haiyang Cheng、Xing Shen、Yongqi Lai 等</sub>  
+- **[From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes](https://doi.org/10.1016/j.ensm.2026.105762)**  
+  <sub>2026-12-25 · Energy Storage Materials · Liming Zhang、Jian Lu、Han Qin 等</sub>  
 
-- **[Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes](https://doi.org/10.1002/aenm.72008)**  
-  <sub>2026-12-24 · Advanced Energy Materials · Ruochen Xu、Holger Geßwein、Ramon Zimmermanns 等（期刊期次 2026-12-24）</sub>  
-  > Mn‐Cu‐Fe‐based layered oxides offer a Ni‐free cathode alternative for Na‐ion batteries, where excluding the Mn 4+ /Mn 3+ redox pair improves long‐term stability but limits reversible capacity. Increasing Fe content can enhance capacity, yet…
+- **[Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries](https://doi.org/10.1002/anie.3505402)**  
+  <sub>2026-12-25 · Angewandte Chemie International Edition · Jiajia An、Qiang Wang、Hanlin Wang 等（期刊期次 2026-12-24）</sub>  
+  > Manganese‐based polyanionic compounds are promising cathodes for sodium‐ion batteries (SIBs), yet their cycling stability is severely compromised by the intrinsic Jahn–Teller distortion (JTD) of Mn 3+ , which induces localized lattice strai…
 
-- **[Balanced sodium storage kinetics and structural stability of Mn-vacancy rich cathode for sodium ion batteries](https://doi.org/10.1016/j.ensm.2026.105760)**  
-  <sub>2026-12-24 · Energy Storage Materials · Ruotong Li、Can Chen、Xi Guo 等</sub>  
+- **[High-Entropy Electronic Structure Drives Lattice Stress Release in Prussian Blue Analogues for Durable High-Voltage Aqueous Mn-Ion Batteries](https://doi.org/10.1016/j.nanoen.2026.112748)**  
+  <sub>2026-12-25 · Nano Energy · Cong Li、Runming Zeng、Sha Luo 等</sub>  
 
 ---
 
