@@ -6,21 +6,15 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-26 02:51 UTC　·　**今日新增**：3 篇　·　**累计收录**：72 篇
+**最近更新**：2026-12-27 02:24 UTC　·　**今日新增**：1 篇　·　**累计收录**：73 篇
 
 ---
 
 ## 今日新增
 
-- **[From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes](https://doi.org/10.1016/j.ensm.2026.105762)**  
-  <sub>2026-12-25 · Energy Storage Materials · Liming Zhang、Jian Lu、Han Qin 等</sub>  
-
-- **[Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries](https://doi.org/10.1002/anie.3505402)**  
-  <sub>2026-12-25 · Angewandte Chemie International Edition · Jiajia An、Qiang Wang、Hanlin Wang 等（期刊期次 2026-12-24）</sub>  
-  > Manganese‐based polyanionic compounds are promising cathodes for sodium‐ion batteries (SIBs), yet their cycling stability is severely compromised by the intrinsic Jahn–Teller distortion (JTD) of Mn 3+ , which induces localized lattice strai…
-
-- **[High-Entropy Electronic Structure Drives Lattice Stress Release in Prussian Blue Analogues for Durable High-Voltage Aqueous Mn-Ion Batteries](https://doi.org/10.1016/j.nanoen.2026.112748)**  
-  <sub>2026-12-25 · Nano Energy · Cong Li、Runming Zeng、Sha Luo 等</sub>  
+- **[Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors](https://doi.org/10.1002/adma.76254)**  
+  <sub>2026-12-26 · Advanced Materials · Jiaqi Yu、Junxiang Chen、Junheng Huang 等（期刊期次 2026-12-25）</sub>  
+  > Aqueous sodium‐ion hybrid capacitors (SIHCs) offer a promising route toward safe, sustainable, and resource‐abundant energy storage beyond lithium‐ion batteries, yet their development is constrained by the difficulty of reconciling cathode…
 
 ---
 

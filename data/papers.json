@@ -1269,6 +1269,24 @@
    "query": "Prussian blue analogue sodium cathode",
    "route": "普鲁士蓝",
    "first_seen": "2026-12-26"
+  },
+  "doi:10.1002/adma.76254": {
+   "key": "doi:10.1002/adma.76254",
+   "source": "Crossref",
+   "title": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
+   "abstract": "Aqueous sodium‐ion hybrid capacitors (SIHCs) offer a promising route toward safe, sustainable, and resource‐abundant energy storage beyond lithium‐ion batteries, yet their development is constrained by the difficulty of reconciling cathode redox activity, ion‐transport kinetics, and structural stability. Here, we introduce configurational entropy as a design parameter to regulate local coordination chemistry in high‐entropy Prussian blue analogues (HE‐PBAs), enabling simultaneous framework stabilization and redox activation. Operando spectroscopy and machine‐learning‐assisted atomistic simulations reveal chemically differentiated metal coordination environments that couple multi‐metal redox processes with lattice‐strain regulation. The redox‐active Mn, Fe, Co, and Cu centers provide complementary charge‐compensation pathways, while Ni‐containing coordination environments contribute to accommodating local distortions. The coordination and electronic interactions facilitate Na + transport kinetics while suppressing structural deformation, yielding a quasi‐zero‐strain reaction with only 1.71% unit‐cell volume variation during cycling. Leveraging entropy‐regulated coordination–structure coupling, the resulting aqueous SIHCs achieves high‐energy/power density of 113.2 Wh kg −1 /20640 W kg −1 and ultralong cycling life over 30 000 cycles. A quasi‐solid‐state flexible pouch cell further retains 92.2% of its initial energy density under bending, demonstrating mechanical resilience. This work uncovers configurational entropy as a chemical variable for programming coordination chemistry and structure–reactivity coupling in multicomponent open‐framework electrodes for next‐generation sodium‐based energy storage.",
+   "date": "2026-12-26",
+   "issue_date": "2026-12-25",
+   "url": "https://doi.org/10.1002/adma.76254",
+   "venue": "Advanced Materials",
+   "authors": [
+    "Jiaqi Yu",
+    "Junxiang Chen",
+    "Junheng Huang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "普鲁士蓝",
+   "first_seen": "2026-12-27"
   }
  }
 }
