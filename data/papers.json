@@ -1287,6 +1287,24 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "普鲁士蓝",
    "first_seen": "2026-12-27"
+  },
+  "doi:10.1002/anie-26-24366": {
+   "key": "doi:10.1002/anie-26-24366",
+   "source": "Crossref",
+   "title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+   "abstract": "Initially anode‐free sodium metal batteries (AFSMBs) offer high energy density, streamlined fabrication, and cost‐effectiveness, yet suffer from the dilemma of limited sodium inventory and irreversible sodium depletion. Herein, a whole‐cell Na‐inventory management strategy is proposed, which synergistically integrates interfacial Na preservation with intrinsic Na compensation. To illustrate, AFSMBs were assembled by pairing a nanosilver‐modified current collector (N‐Ag/Cu), fabricated via a silver‐mirror reaction, with a Na‐rich cathode (9‐FN@NVP) prepared through a one‐step process. Experimental and theoretical results reveal that N‐Ag/Cu exhibits a favorable balance between Na affinity and low reactivity, while Ag/Cu‐induced charge redistribution mitigates self‐discharge and facilitates the formation of anion‐derived, self‐limiting solid electrolyte interphase (SEI) to decrease Na loss by suppressing parasitic reactions and dendritic growth. The 9‐FN@NVP provides cyclable Na for reversible (de)intercalation and compensates for irreversible Na loss during interphase formation and subsequent cycling. Consequently, the anode‐free pouch cell exhibits an energy density of 318 Wh kg −1 and maintains stable cycling for 250 cycles. Remarkably, wide‐temperature stability (−30°C to 60°C) is achieved, with nearly 100% capacity retention after 3500 cycles at −30°C. This work offers a promising strategy for advancing anode‐free sodium metal batteries through whole‐cell Na‐inventory management.",
+   "date": "2026-12-27",
+   "issue_date": "2026-12-26",
+   "url": "https://doi.org/10.1002/anie-26-24366",
+   "venue": "Angewandte Chemie International Edition",
+   "authors": [
+    "Wenlong Su",
+    "Yang Gao",
+    "Yini Long"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "其他",
+   "first_seen": "2026-12-28"
   }
  }
 }
