@@ -1305,6 +1305,24 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "其他",
    "first_seen": "2026-12-28"
+  },
+  "doi:10.1002/aenm.72006": {
+   "key": "doi:10.1002/aenm.72006",
+   "source": "Crossref",
+   "title": "Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies",
+   "abstract": "Realizing sodium‐ion batteries with (SIBs) competitive energy densities for grid‐scale storage necessitates high‐voltage operation of layered oxide cathodes. However, deep desodiation triggers intertwined bulk and surface degradation, including irreversible phase transitions, lattice oxygen loss, and mechanical cracking, as well as surface degradation. Overcoming the intertwined bottlenecks demands a shift from empirical optimization to mechanism guided rational design. This review systematically analyzes the intrinsic chemistry, structure, and property relationships of layered oxide cathodes to clarify degradation pathways and guide targeted stabilization strategies. Multi‐scale structural stabilization strategies are divided into bulk chemistry regulation through different site doping and multiphase intergrowth to anchor the lattice structure, surface with functional coatings, and single crystallization with facet control to tailor surface reactivity and eliminate grain boundary cracking. We systematically elucidate how these approaches remodel structural and chemical stability to achieve the trade‑off between high capacity and long‑term cycling. This review aims to provide a clearer mechanistic understanding of the relationships among structural chemistry, failure mechanisms, and modification strategies in layered oxide cathodes to provide a guidance for the rational design of high‐performance layered cathodes for practical SIBs.",
+   "date": "2026-12-28",
+   "issue_date": "2026-12-28",
+   "url": "https://doi.org/10.1002/aenm.72006",
+   "venue": "Advanced Energy Materials",
+   "authors": [
+    "Jing Cui",
+    "Ranran Li",
+    "Xinao Zhang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-29"
   }
  }
 }
