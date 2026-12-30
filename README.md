@@ -6,15 +6,13 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-29 04:37 UTC　·　**今日新增**：1 篇　·　**累计收录**：75 篇
+**最近更新**：2026-12-30 03:23 UTC　·　**今日新增**：0 篇　·　**累计收录**：75 篇
 
 ---
 
 ## 今日新增
 
-- **[Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies](https://doi.org/10.1002/aenm.72006)**  
-  <sub>2026-12-28 · Advanced Energy Materials · Jing Cui、Ranran Li、Xinao Zhang 等（期刊期次 2026-12-28）</sub>  
-  > Realizing sodium‐ion batteries with (SIBs) competitive energy densities for grid‐scale storage necessitates high‐voltage operation of layered oxide cathodes. However, deep desodiation triggers intertwined bulk and surface degradation, inclu…
+今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
 
 ---
 
