@@ -1323,6 +1323,42 @@
    "query": "sodium-ion battery cathode polyanion",
    "route": "层状氧化物",
    "first_seen": "2026-12-29"
+  },
+  "doi:10.1021/acsenergylett.6c02903": {
+   "key": "doi:10.1021/acsenergylett.6c02903",
+   "source": "Crossref",
+   "title": "Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes",
+   "abstract": "Thick electrodes offer a route to increasing battery energy density but face challenges in reaction kinetics and mechanical integrity. Herein, anionic carboxymethyl groups are introduced into konjac glucomannan (KGM) to regulate the balance of noncovalent interactions governing binder conformation in solution. Carboxymethylated KGM (CMKGM) adopts a more extended conformation, promoting uniform particle dispersion and interfacial adhesion. The resulting electrode architecture facilitates the formation of a thin, inorganic-rich cathode−electrolyte interphase, improving Na+ transport and suppressing interfacial side reactions. A Na4Fe3(PO4)2P2O7 cathode incorporating CMKGM delivers an areal capacity of 3.2 mAh cm−2 at a mass loading of 31.1 mg cm−2. Full cells assembled with hard carbon retain 87.2% of their initial capacity after 300 cycles at 0.5 C, compared with 44.3% for cells employing poly(vinylidene fluoride). This work presents a binder design strategy for the aqueous processing of thick sodium-ion battery cathodes.",
+   "date": "2026-12-30",
+   "issue_date": "2026-12-30",
+   "url": "https://doi.org/10.1021/acsenergylett.6c02903",
+   "venue": "ACS Energy Letters",
+   "authors": [
+    "Wenxi Zhao",
+    "Jinqiao Hu",
+    "Hanlin Wang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2026-12-31"
+  },
+  "doi:10.1002/adma.76308": {
+   "key": "doi:10.1002/adma.76308",
+   "source": "Crossref",
+   "title": "Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes",
+   "abstract": "Preserving transition‐metal (TM) superlattice ordering during cycling remains challenging, yet the role of the surrounding anion framework in sustaining this ordering remains insufficiently understood. Here we implement an anion‐regulation strategy in a P2‐type Na 0.75 Li 0.08 Ni 0.25 Mn 0.67 O 1.95 F 0.05 (NLNMOF) cathode. Li incorporation promotes LiMn 6 ‐type ordering and mitigates initial phase changes, while further F substitution reshapes local cation coordination toward LiNiMn 5 ‐type environments and extends the durability of the ordered framework. This anion‐site regulation shortens TM─O/F bonds and enhances metal–anion orbital hybridization, supporting the preservation of superlattice ordering during cycling. These local structural and electronic changes are associated with reduced oxygen release and enhanced structural stability during prolonged cycling. The resulting NLNMOF cathode combines enhanced structural stability with favorable sodium‐ion transport, retaining 82.1% of its capacity after 2000 cycles at 10 C and delivering improved cycling stability in full cells. These findings establish anion regulation as a route to extending the durability of cation‐ordered frameworks in high‐voltage layered oxide cathodes.",
+   "date": "2026-12-30",
+   "issue_date": "2026-12-29",
+   "url": "https://doi.org/10.1002/adma.76308",
+   "venue": "Advanced Materials",
+   "authors": [
+    "Yuhang Ye",
+    "Yin Huang",
+    "Jiangfeng Huang"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2026-12-31"
   }
  }
 }

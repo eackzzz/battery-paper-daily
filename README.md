@@ -6,13 +6,19 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-30 03:23 UTC　·　**今日新增**：0 篇　·　**累计收录**：75 篇
+**最近更新**：2026-12-31 03:32 UTC　·　**今日新增**：2 篇　·　**累计收录**：77 篇
 
 ---
 
 ## 今日新增
 
-今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
+- **[Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes](https://doi.org/10.1021/acsenergylett.6c02903)**  
+  <sub>2026-12-30 · ACS Energy Letters · Wenxi Zhao、Jinqiao Hu、Hanlin Wang 等（期刊期次 2026-12-30）</sub>  
+  > Thick electrodes offer a route to increasing battery energy density but face challenges in reaction kinetics and mechanical integrity. Herein, anionic carboxymethyl groups are introduced into konjac glucomannan (KGM) to regulate the balance…
+
+- **[Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes](https://doi.org/10.1002/adma.76308)**  
+  <sub>2026-12-30 · Advanced Materials · Yuhang Ye、Yin Huang、Jiangfeng Huang 等（期刊期次 2026-12-29）</sub>  
+  > Preserving transition‐metal (TM) superlattice ordering during cycling remains challenging, yet the role of the surrounding anion framework in sustaining this ordering remains insufficiently understood. Here we implement an anion‐regulation…
 
 ---
 
