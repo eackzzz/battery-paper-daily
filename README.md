@@ -6,19 +6,19 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2026-12-31 03:32 UTC　·　**今日新增**：2 篇　·　**累计收录**：77 篇
+**最近更新**：2027-01-01 03:40 UTC　·　**今日新增**：2 篇　·　**累计收录**：79 篇
 
 ---
 
 ## 今日新增
 
-- **[Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes](https://doi.org/10.1021/acsenergylett.6c02903)**  
-  <sub>2026-12-30 · ACS Energy Letters · Wenxi Zhao、Jinqiao Hu、Hanlin Wang 等（期刊期次 2026-12-30）</sub>  
-  > Thick electrodes offer a route to increasing battery energy density but face challenges in reaction kinetics and mechanical integrity. Herein, anionic carboxymethyl groups are introduced into konjac glucomannan (KGM) to regulate the balance…
+- **[Entropy‐Driven d‐Band Broadening Increases d–p Hybridization of High‐Rate Polyanionic Cathodes for Advanced Sodium‐Ion Batteries](https://doi.org/10.1002/adfm.80607)**  
+  <sub>2026-12-31 · Advanced Functional Materials · Hao Wang、Guoli Xu、Shaowei Kang 等（期刊期次 2026-12-31）</sub>  
+  > Fe‐based sulfate polyanionic cathodes Na 2.5 Fe 1.75 (SO 4 ) 3 (NFS) are attractive for sodium‐ion batteries owing to their high operating voltage, low cost, and intrinsic safety. However, intrinsically localized Fe 3d states and weak Fe 3d…
 
-- **[Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes](https://doi.org/10.1002/adma.76308)**  
-  <sub>2026-12-30 · Advanced Materials · Yuhang Ye、Yin Huang、Jiangfeng Huang 等（期刊期次 2026-12-29）</sub>  
-  > Preserving transition‐metal (TM) superlattice ordering during cycling remains challenging, yet the role of the surrounding anion framework in sustaining this ordering remains insufficiently understood. Here we implement an anion‐regulation…
+- **[P2/O3 Heterointerface‐Coupled Architecture for Multiscale Kinetic Regulation and Reversible Sodium Storage in Layered Oxide Cathodes](https://doi.org/10.1002/adfm.80506)**  
+  <sub>2026-12-31 · Advanced Functional Materials · Yalin Ju、Siliang Liu、Ting Zhang 等（期刊期次 2026-12-31）</sub>  
+  > P2/O3 biphasic layered oxides offer a promising route to reconcile the fast kinetics of P‐type stacking with the high Na‐storage capability of O‐type stacking. However, how heterointerfaces regulate the kinetic processes across different le…
 
 ---
 

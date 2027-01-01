@@ -1359,6 +1359,42 @@
    "query": "sodium-ion battery cathode layered oxide",
    "route": "层状氧化物",
    "first_seen": "2026-12-31"
+  },
+  "doi:10.1002/adfm.80607": {
+   "key": "doi:10.1002/adfm.80607",
+   "source": "Crossref",
+   "title": "Entropy‐Driven d‐Band Broadening Increases d–p Hybridization of High‐Rate Polyanionic Cathodes for Advanced Sodium‐Ion Batteries",
+   "abstract": "Fe‐based sulfate polyanionic cathodes Na 2.5 Fe 1.75 (SO 4 ) 3 (NFS) are attractive for sodium‐ion batteries owing to their high operating voltage, low cost, and intrinsic safety. However, intrinsically localized Fe 3d states and weak Fe 3d‐O 2p hybridization lead to FeO 6 distortion, sluggish electron transport, and stress accumulation during cycling, thereby limiting their electrochemical performance and practical deployment. Herein, we propose an entropy‐driven d‐band broadening (EDB) strategy by incorporating multiple first‐row 3d transition metals (Mn, Ni, Co, Cu, and Zn) into the Fe sites of Na 2.5 Fe 1.75 (SO 4 ) 3 (NFS‐EDB), where synergistic orbital overlap broadens and delocalizes the d band, thereby enhancing Fe/TM 3d‐O 2p hybridization. The reconstructed electronic structure simultaneously strengthens Fe/TM‐O covalency and accelerates reaction kinetics by narrowing the bandgap, facilitating charge‐transfer and Na + migration kinetics. This synergistic regulation reduces lattice‐volume variation and homogenizes stress distribution, thereby suppressing particle cracking and interfacial side reactions during prolonged cycling. Consequently, NFS‐EDB delivers 103.9 mAh g −1 at 0.1 C, retains 84.3 mAh g −1 at 30 C, and maintains 92.2% capacity after 5000 cycles at 20 C. These findings establish EDB as a general electronic‐structure design strategy that couples orbital hybridization with stress stabilization, providing a framework for developing durable high‐power polyanionic cathodes.",
+   "date": "2026-12-31",
+   "issue_date": "2026-12-31",
+   "url": "https://doi.org/10.1002/adfm.80607",
+   "venue": "Advanced Functional Materials",
+   "authors": [
+    "Hao Wang",
+    "Guoli Xu",
+    "Shaowei Kang"
+   ],
+   "query": "sodium-ion battery cathode polyanion",
+   "route": "聚阴离子",
+   "first_seen": "2027-01-01"
+  },
+  "doi:10.1002/adfm.80506": {
+   "key": "doi:10.1002/adfm.80506",
+   "source": "Crossref",
+   "title": "P2/O3 Heterointerface‐Coupled Architecture for Multiscale Kinetic Regulation and Reversible Sodium Storage in Layered Oxide Cathodes",
+   "abstract": "P2/O3 biphasic layered oxides offer a promising route to reconcile the fast kinetics of P‐type stacking with the high Na‐storage capability of O‐type stacking. However, how heterointerfaces regulate the kinetic processes across different length scales remains insufficiently understood. Herein, a series of Na x Cu 0.07 Ni 0.30 Mn 0.53 Ti 0.10 O 2 layered cathodes with systematically varied P2/O3 phase compositions are constructed by tuning the Na content, guided by “cationic potential” concept. The optimized Na 0.82 Cu 0.07 Ni 0.30 Mn 0.53 Ti 0.10 O 2 (Na82) cathode features abundant intergrown P2/O3 heterointerfaces and delivers a reversible capacity of 145.8 mAh g −1 , superior rate capability, and 80.2% capacity retention after 200 cycles at 1 C. Multiscale analyses reveal that the P2/O3 heterointerfaces establish a kinetically coupled architecture that simultaneously facilitates interfacial charge transfer and cross‐phase Na + transport. Notably, this kinetic acceleration is not achieved at the expense of structural reversibility, as evidenced by the highly reversible phase evolution, mitigated lattice variation, and reversible charge compensation of Na82, revealing by in‐situ XRD and ex‐situ XAS. Furthermore, the Na82 cathode is well matched with a nonpresodiated hard carbon anode in full cells. This work shows that P2/O3 heterointerfaces act as a coupled architecture that enables multiscale kinetic regulation while preserving highly reversible structural evolution, providing mechanistic insight into the applicability of heterointerface engineering for high‐performance sodium layered oxide cathodes.",
+   "date": "2026-12-31",
+   "issue_date": "2026-12-31",
+   "url": "https://doi.org/10.1002/adfm.80506",
+   "venue": "Advanced Functional Materials",
+   "authors": [
+    "Yalin Ju",
+    "Siliang Liu",
+    "Ting Zhang"
+   ],
+   "query": "sodium-ion battery cathode layered oxide",
+   "route": "层状氧化物",
+   "first_seen": "2027-01-01"
   }
  }
 }
