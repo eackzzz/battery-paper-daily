@@ -6,19 +6,13 @@
 
 期刊文献只保留电池方向主流顶刊（24 个刊，白名单见 `config.json`，可自行增删）；arXiv 是预印本，不做期刊过滤。
 
-**最近更新**：2027-01-01 03:40 UTC　·　**今日新增**：2 篇　·　**累计收录**：79 篇
+**最近更新**：2027-01-02 03:15 UTC　·　**今日新增**：0 篇　·　**累计收录**：79 篇
 
 ---
 
 ## 今日新增
 
-- **[Entropy‐Driven d‐Band Broadening Increases d–p Hybridization of High‐Rate Polyanionic Cathodes for Advanced Sodium‐Ion Batteries](https://doi.org/10.1002/adfm.80607)**  
-  <sub>2026-12-31 · Advanced Functional Materials · Hao Wang、Guoli Xu、Shaowei Kang 等（期刊期次 2026-12-31）</sub>  
-  > Fe‐based sulfate polyanionic cathodes Na 2.5 Fe 1.75 (SO 4 ) 3 (NFS) are attractive for sodium‐ion batteries owing to their high operating voltage, low cost, and intrinsic safety. However, intrinsically localized Fe 3d states and weak Fe 3d…
-
-- **[P2/O3 Heterointerface‐Coupled Architecture for Multiscale Kinetic Regulation and Reversible Sodium Storage in Layered Oxide Cathodes](https://doi.org/10.1002/adfm.80506)**  
-  <sub>2026-12-31 · Advanced Functional Materials · Yalin Ju、Siliang Liu、Ting Zhang 等（期刊期次 2026-12-31）</sub>  
-  > P2/O3 biphasic layered oxides offer a promising route to reconcile the fast kinetics of P‐type stacking with the high Na‐storage capability of O‐type stacking. However, how heterointerfaces regulate the kinetic processes across different le…
+今天没有新文献。若连续几天为空，请检查 `config.json` 里的关键词和期刊白名单。
 
 ---
 
